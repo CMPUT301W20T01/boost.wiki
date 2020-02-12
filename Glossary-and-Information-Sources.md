@@ -1,0 +1,2 @@
+## Info
+Here you will find a list of special terminology used in our application domain along with their definitions. In addition you can find a list of useful informational references and links to related or competitive products. Lastly you will find our open source license for the application.
