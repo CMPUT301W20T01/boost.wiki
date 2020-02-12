@@ -1,2 +1,11 @@
-## Info
+### Info
 Here you will find a list of special terminology used in our application domain along with their definitions. In addition you can find a list of useful informational references and links to related or competitive products. Lastly you will find our open source license for the application.
+
+### Terminology
+* **Ride-sharing App:** An application that allows riders to post requests for rides and connect with drivers who can accept their ride requests. 
+* **Boost:** The name of this ride-sharing app.
+* **User:** An individual that has created an account to use the application.
+* **Rider:** A user who is trying to get a ride. The rider posts ride requests.
+* **Driver:** A user who is able to drive a rider. The driver accepts ride requests.
+* **Ride:** A vehicular journey from one location to another.
+* **QR-Bucks:** A form of currency. It is like an IOU but in QR code form.
