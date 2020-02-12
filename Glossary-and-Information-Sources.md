@@ -8,4 +8,23 @@ Here you will find a list of special terminology used in our application domain 
 * **Rider:** A user who is trying to get a ride. The rider posts ride requests.
 * **Driver:** A user who is able to drive a rider. The driver accepts ride requests.
 * **Ride:** A vehicular journey from one location to another.
-* **QR-Bucks:** A form of currency. It is like an IOU but in QR code form.
+* **QR-Bucks:** The form of currency used between riders and drivers. It is like an IOU but in QR code form.
+
+### License
+GNU General Public License
+
+    Boost app for CMPUT 301 at the University of Alberta
+    Copyright (C) 2020 CMPUT301W20T01
+
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with this program.  If not, see <https://www.gnu.org/licenses/>.
