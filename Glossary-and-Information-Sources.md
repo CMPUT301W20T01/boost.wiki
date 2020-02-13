@@ -14,9 +14,6 @@ Here you will find a list of special terminology used in our application domain 
 * **Rating:** The rating of a driver for his/her service, either a thumbs up or a thumbs down.
 * **Profile:** The user profile, displaying information such as name, username, photo, email, phone number and rating of a user.
 * **Geo-location:** The identification or estimation of the real-world geographic location of an object such as mobile phone. [1]
-* **UC 01.XX.XX:** A user case from the perspective of a rider.
-* **UC 02.XX.XX:** A user case from the perspective of a driver.
-* **UC 03.XX.XX:** A user case from the perspective of a user.
 
 ### Citations
 [1] Definition from https://en.wikipedia.org/wiki/Geolocation
