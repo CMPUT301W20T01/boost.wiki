@@ -1,5 +1,15 @@
-# Welcome to the boost wiki!
+# Welcome to the Boost wiki!
+## Team Members:
+* Matthew Brischuk - AjaxtheOriginal
+* Alex Bali - alexbali
+* Andreea Muresan - andremures
+* Xin Hu - ChinaHuxin
+* Michelle Aubin - michelle-aubin
+* Monica Uwalaka - Monica-Uwalaka
+* Nhan Nguyen - nhtnhan
 
 ## Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W20T01/boost/wiki/Product-Backlog)
+* User Interface Mockups and Storyboard Sequences
+* Object-Oriented Analysis
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T01/boost/wiki/Glossary-and-Information-Sources)
