@@ -80,7 +80,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 02.01.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider or driver, I want to see the status of a request that I am involved in |
-| Rationale | To see the status of the request: if the rider accepts the driver's ride offer, if the driver accepts the rider's request. |
+| Rationale | To see the status of the request: if the rider accepts the driver's ride offer if the driver accepts the rider's request. |
 | Story Points | 3 |
 | Risk-level | medium | 
 
@@ -102,15 +102,15 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 03.03.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. |
-| Rationale |To be able to access the driver info when they accept rider's request. To be able to access the rider info when they request the ride or accept driver's offer. |
-| Story Points |  |
-| Risk-level |  |
+| Rationale |To be able to access the driver info when they accept the rider's request. To be able to access the rider info when they request the ride or accept driver's offer. |
+| Story Points | 1 |
+| Risk-level | low |
 
 ## Searching
 |   | US 04.01.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a driver, I want to browse and search for open requests by geo-location. |
-| Rationale | To make sure updating open request DB. To filter request based on location, preferred ranges from driver current location. To prevent drivers from taking recently accepted request |
+| Rationale | To make sure updating open request DB. To filter requests based on location, preferred ranges from driver current location. To prevent drivers from taking recently accepted request |
 | Story Points | 1 |
 | Risk-level | low |
 
@@ -124,7 +124,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 
 |   | US 05.02.01 |
 | ------------- | ------------- |
-| Partial User Story  | As a driver, I want to view the current active request. |
+| Partial User Story  | As a driver, I want to view the currently active request. |
 | Rationale | To check the active request's information (pickup location, rider's info) for any changes. |
 | Story Points | 2 |
 | Risk-level | medium |
@@ -139,7 +139,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 ## Offline behavior
 |   | US 06.01.01 |
 | ------------- | ------------- |
-| Partial User Story  | As an driver, I want to see requests that I already accepted while offline. |
+| Partial User Story  | As a driver, I want to see requests that I already accepted while offline. |
 | Rationale | To check the accepted request's info (pickup location, rider's contact info). |
 | Story Points | 2 |
 | Risk-level | low |
@@ -147,21 +147,21 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 06.02.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to see the current request, even if I am offline. |
-| Rationale | To view the request information even if rider loses or has low internet connectivity. |
+| Rationale | To view the request information even if the rider loses or has low internet connectivity. |
 | Story Points | 1 |
 | Risk-level | low |
 
 ## Location
 |   | US 07.01.01 |
 | ------------- | ------------- |
-| Partial User Story  | As a rider, I want to specify a start and end geo locations on a map for a request. |
+| Partial User Story  | As a rider, I want to specify a start and end geo-locations on a map for a request. |
 | Rationale | To be able to pick a point on the map where the rider wants to be picked up. To be able to pick a point on the map where the rider wants to be dropped off. |
 | Story Points | 2 |
 | Risk-level | medium |
 
 |   | US 07.02.01 |
 | ------------- | ------------- |
-| Partial User Story  | As a driver, I want to view start and end geo locations on a map for a request. |
+| Partial User Story  | As a driver, I want to view start and end geo-locations on a map for a request. |
 | Rationale | To see where a rider wants to be picked up and dropped off so the driver can decide if they want to accept the ride request. |
 | Story Points | 2 |
 | Risk-level | medium |
