@@ -8,11 +8,23 @@ Here you will find a list of special terminology used in our application domain 
 * **Rider:** A user who is trying to get a ride. The rider posts ride requests.
 * **Driver:** A user who is able to drive a rider. The driver accepts ride requests.
 * **Ride:** A vehicular journey from one location to another.
+* **Request:** A request is made by a rider who is in need of a ride.
+* **Status:** The status of a ride, it can either be in progress, canceled, or completed.
 * **QR-Bucks:** The form of currency used between riders and drivers. It is like an IOU but in QR code form.
-* **Rating:** The rating of a driver, either a thumbs up or a thumbs down, based on the average rating given to the driver by riders.
+* **Rating:** The rating of a driver for his/her service, either a thumbs up or a thumbs down.
+* **Profile:** The user profile, displaying information such as name, username, photo, email, phone number and rating of a user.
+* **Geo-location:** The identification or estimation of the real-world geographic location of an object such as mobile phone. [1]
 * **UC 01.XX.XX:** A user case from the perspective of a rider.
 * **UC 02.XX.XX:** A user case from the perspective of a driver.
 * **UC 03.XX.XX:** A user case from the perspective of a user.
+
+### Citations
+[1] Definition from https://en.wikipedia.org/wiki/Geolocation
+
+### Related/Competitive Apps
+* Uber [Android](https://play.google.com/store/apps/details?id=com.ubercab&hl=en_CA) | [IOS](https://apps.apple.com/ca/app/uber/id368677368)
+* Lyft [Android](https://play.google.com/store/apps/details?id=me.lyft.android&hl=en_CA) | [IOS](https://apps.apple.com/ca/app/lyft/id529379082)
+* Poparide [Android](https://play.google.com/store/apps/details?id=com.hitchplanet.android&hl=en_CA) | [IOS](https://apps.apple.com/ca/app/poparide/id1045332129)
 
 
 ### License
