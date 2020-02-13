@@ -65,7 +65,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 01.10.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to see the driver's profile and ratings. |
-| Rationale | To decide if I want to the driver's accepting my ride request. |
+| Rationale | To decide if I want the driver who is accepting my ride request. |
 | Story Points | 2 |
 | Risk-level | low |
 
