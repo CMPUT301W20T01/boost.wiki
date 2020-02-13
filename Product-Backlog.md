@@ -154,29 +154,29 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 07.01.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to specify a start and end geo locations on a map for a request. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To be able to pick a point on the map where the rider wants to be picked up. To be able to pick a point on the map where the rider wants to be dropped off. |
+| Story Points | 2 |
+| Risk-level | medium |
 
 |   | US 07.02.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a driver, I want to view start and end geo locations on a map for a request. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To see where a rider wants to be picked up and dropped off so the driver can decide if they want to accept the ride request. |
+| Story Points | 2 |
+| Risk-level | high |
 
 ## Payment
 |   | US 08.01.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them. |
-| Rationale | To pay the driver a previously decided upon price |
-| Story Points | 2 |
-| Risk-level | medium |
+| Rationale | To pay the driver a previously decided upon price. |
+| Story Points | 3 |
+| Risk-level | high |
 
 |   | US 08.02.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a driver I want to scan my rider's QR-Bucks to get paid! |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To get paid the amount previously decided upon. |
+| Story Points | 3 |
+| Risk-level | high |
 
