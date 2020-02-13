@@ -19,55 +19,164 @@ Here you will find a backlog of our product's requirements in the form of partia
 | Story Points |  |
 | Risk-level |  |
 
-US 01.03.01
+|   | US 01.03.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 01.04.01
+|   | US 01.04.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 01.05.01
+|   | US 01.05.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 01.06.01
+|   | US 01.06.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 01.07.01
+|   | US 01.07.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 01.08.01
+|   | US 01.08.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 01.10.01
+|   | US 01.10.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 01.11.01
+|   | US 01.11.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
 ## Status
-US 02.01.01
+|   | US 02.01.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
 ## User Profile
-US 03.01.01
+|   | US 03.01.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 03.02.01
+|   | US 03.02.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 03.03.01
+|   | US 03.03.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
 ## Searching
-US 04.01.01
+|   | US 04.01.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-Accepting
-US 05.01.01
+## Accepting
+|   | US 05.01.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 05.02.01
+|   | US 05.02.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 05.03.01
+|   | US 05.03.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
 ## Offline behavior
-US 06.01.01
+|   | US 06.01.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 06.02.01
+|   | US 06.02.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
 ## Location
-US 07.01.01
+|   | US 07.01.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 07.02.01
+|   | US 07.02.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
 ## Payment
+|   | US 08.01.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
-US 08.01.01
-
-US 08.02.01
+|   | US 08.02.01 |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
