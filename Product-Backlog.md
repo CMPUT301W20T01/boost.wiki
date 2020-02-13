@@ -102,7 +102,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 03.03.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. |
-| Rationale |  |
+| Rationale |To be able to access the driver info when they accept rider's request. To be able to access the rider info when they request the ride or accept driver's offer. |
 | Story Points |  |
 | Risk-level |  |
 
