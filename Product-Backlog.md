@@ -2,7 +2,7 @@
 Here you will find a backlog of our product's requirements in the form of partial user stories.
 * **Story Points:** 1 story point = 2 hours of work.
 * **Risk-level:** How hard will this requirement be to implement and how important it is. Can be high, medium, or low.
-* **Rationale: ** As a [end user role], I want [the desire] so that [the rationale].
+* **Rationale:** As a [end user role], I want [the desire] so that [the rationale].
 
 # User Stories
 ## Requests
