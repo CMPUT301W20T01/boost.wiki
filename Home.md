@@ -10,6 +10,7 @@
 
 ## Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W20T01/boost/wiki/Product-Backlog)
-* User Interface Mockups and Storyboard Sequences
+* User Interface Mockups
+* Storyboard Sequences
 * Object-Oriented Analysis
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T01/boost/wiki/Glossary-and-Information-Sources)
