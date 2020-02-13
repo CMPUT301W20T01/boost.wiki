@@ -125,24 +125,24 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 05.02.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a driver, I want to view the current active request. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To check the active request's information (pickup location, rider's info) for any changes. |
+| Story Points | 2 |
+| Risk-level | medium |
 
 |   | US 05.03.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a driver, I want to be notified if my ride offer was accepted. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To confirm the ride before picking up the rider. To be notified if the rider accepts/rejects the ride offer. |
+| Story Points | 2 |
+| Risk-level | medium |
 
 ## Offline behavior
 |   | US 06.01.01 |
 | ------------- | ------------- |
 | Partial User Story  | As an driver, I want to see requests that I already accepted while offline. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To check the accepted request's info (pickup location, rider's contact info). |
+| Story Points | 2 |
+| Risk-level | low |
 
 |   | US 06.02.01 |
 | ------------- | ------------- |
