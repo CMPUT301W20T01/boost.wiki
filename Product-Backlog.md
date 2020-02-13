@@ -1,20 +1,23 @@
 # Info
 Here you will find a backlog of our product's requirements in the form of partial user stories.
 * **Story Points:** 1 story point = 2 hours of work.
-* **Risk-level:** How hard to implement and important is this requirement. Can be high, medium, or low.
+* **Risk-level:** How hard will this requirement be to implement and how important it is. Can be high, medium, or low.
 
 # User Stories
 ## Requests
-| Type  | Description |
+|   | US 01.01.01  |
 | ------------- | ------------- |
-| User Story ID  | US 01.01.01  |
 | Partial User Story  |  As a rider, I want to request rides between two locations. |
 | Rationale | To get from one location to another. |
 | Story Points | 5 |
 | Risk-level | High |
 
-
-US 01.02.01
+|   | US 01.02.01  |
+| ------------- | ------------- |
+| Partial User Story  |   |
+| Rationale |  |
+| Story Points |  |
+| Risk-level |  |
 
 US 01.03.01
 
