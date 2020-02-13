@@ -80,9 +80,9 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 02.01.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider or driver, I want to see the status of a request that I am involved in |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To see the status of the request: if the rider accepts the driver's ride offer, if the driver accepts the rider's request. |
+| Story Points | 3 |
+| Risk-level | medium | 
 
 ## User Profile
 |   | US 03.01.01 |
