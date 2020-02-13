@@ -2,29 +2,30 @@
 Here you will find a backlog of our product's requirements in the form of partial user stories.
 * **Story Points:** 1 story point = 2 hours of work.
 * **Risk-level:** How hard will this requirement be to implement and how important it is. Can be high, medium, or low.
+* **Rationale: ** As a [end user role], I want [the desire] so that [the rationale].
 
 # User Stories
 ## Requests
 |  | US 01.01.01  |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want to request rides between two locations. |
-| Rationale | To get from one location to another. |
+| Rationale | To get from one location to another. To let drivers see the request on the system. |
 | Story Points | 5 |
 | Risk-level | high |
 
 |   | US 01.02.01  |
 | ------------- | ------------- |
-| Partial User Story  | As a rider, I want to see current request I have open. |
-| Rationale | To see what the rider's current request is. To make sure the rider entered the correct information for their request. |
+| Partial User Story  | As a rider, I want to see the current request I have open. |
+| Rationale | To see what the rider's current request is. To make sure the rider entered the correct information for their request. To cancel the request in case changed of mind. |
 | Story Points | 2 |
 | Risk-level | low |
 
 |   | US 01.03.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to be notified if my request is accepted. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To be notified that a driver accepts the rider's request and is coming. To see the driver's contact information if need. |
+| Story Points | 2 |
+| Risk-level | low |
 
 |   | US 01.04.01 |
 | ------------- | ------------- |
@@ -36,21 +37,21 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 01.05.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to be able to phone or email the driver who accepted a request. |
-| Rationale | To direct the driver to the rider's exact location. To communicate with the driver |
+| Rationale | To direct the driver to the rider's exact location. To communicate with the driver. |
 | Story Points | 3 |
 | Risk-level | high |
 
 |   | US 01.06.01 |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more. |
-| Rationale | To see if the ride is affordable. To reward driver with more money than the original fare. |
+| Rationale | To see if the ride is affordable. To tip the driver. |
 | Story Points | 2 |
 | Risk-level | low |
 
 |   | US 01.07.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to confirm the completion of a request and enable payment.  |
-| Rationale | To be able complete my ride request. |
+| Rationale | To confirm that the driver completes my ride request. To confirm that the rider arrives at the destination. To start the payment process. |
 | Story Points | 3 |
 | Risk-level | medium |
 
@@ -64,16 +65,16 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 01.10.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to see the driver's profile and ratings. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To decide if I want to the driver's accepting my ride request. |
+| Story Points | 2 |
+| Risk-level | low |
 
 |   | US 01.11.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To rate the driver. To decide if I should tip him/her. |
+| Story Points | 3 |
+| Risk-level | medium |
 
 ## Status
 |   | US 02.01.01 |
