@@ -9,6 +9,11 @@ Here you will find a list of special terminology used in our application domain 
 * **Driver:** A user who is able to drive a rider. The driver accepts ride requests.
 * **Ride:** A vehicular journey from one location to another.
 * **QR-Bucks:** The form of currency used between riders and drivers. It is like an IOU but in QR code form.
+* **Rating:** The rating of a driver, either a thumbs up or a thumbs down, based on the average rating given to the driver by riders.
+* **UC 01.XX.XX:** A user case from the perspective of a rider.
+* **UC 02.XX.XX:** A user case from the perspective of a driver.
+* **UC 03.XX.XX:** A user case from the perspective of a user.
+
 
 ### License
 GNU General Public License
