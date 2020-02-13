@@ -163,7 +163,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 | Partial User Story  | As a driver, I want to view start and end geo locations on a map for a request. |
 | Rationale | To see where a rider wants to be picked up and dropped off so the driver can decide if they want to accept the ride request. |
 | Story Points | 2 |
-| Risk-level | high |
+| Risk-level | medium |
 
 ## Payment
 |   | US 08.01.01 |
