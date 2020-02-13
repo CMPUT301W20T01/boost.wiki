@@ -10,14 +10,14 @@ Here you will find a backlog of our product's requirements in the form of partia
 | Partial User Story  |  As a rider, I want to request rides between two locations. |
 | Rationale | To get from one location to another. |
 | Story Points | 5 |
-| Risk-level | High |
+| Risk-level | high |
 
 |   | US 01.02.01  |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to see current request I have open. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To see what the rider's current request is. To make sure the rider entered the correct information for their request. |
+| Story Points | 2 |
+| Risk-level | low |
 
 |   | US 01.03.01 |
 | ------------- | ------------- |
@@ -29,37 +29,37 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 01.04.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to cancel requests.  |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To account for people's plans changing. To account for a user accidentally entering the wrong pick up location/destination. |
+| Story Points | low |
+| Risk-level | 1 |
 
 |   | US 01.05.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to be able to phone or email the driver who accepted a request. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To direct the driver to the rider's exact location. To communicate with the driver |
+| Story Points | 3 |
+| Risk-level | high |
 
 |   | US 01.06.01 |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To see if the ride is affordable. To reward driver with more money than the original fare. |
+| Story Points | 2 |
+| Risk-level | low |
 
 |   | US 01.07.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to confirm the completion of a request and enable payment.  |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To be able complete my ride request. |
+| Story Points | 3 |
+| Risk-level | medium |
 
 |   | US 01.08.01 |
 | ------------- | ------------- |
-| Partial User Story  | As a rider, I want to cancel a ride before the rider picks me up.  |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Partial User Story  | As a rider, I want to cancel a ride before the driver picks me up.  |
+| Rationale | To correct your misuse. |
+| Story Points | 5 |
+| Risk-level | medium |
 
 |   | US 01.10.01 |
 | ------------- | ------------- |
@@ -87,16 +87,16 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 03.01.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a user, I want a profile with a unique username and my contact information. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To be able to differentiate between different users. To create a certain amount of anonymity and privacy. |
+| Story Points | 2 |
+| Risk-level | medium |
 
 |   | US 03.02.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a user, I want to edit the contact information in my profile. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To be able to add information that was forgotten. To be able to change information that has since changed since the account was made |
+| Story Points | 2 |
+| Risk-level | low |
 
 |   | US 03.03.01 |
 | ------------- | ------------- |
@@ -109,17 +109,17 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 04.01.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a driver, I want to browse and search for open requests by geo-location. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To make sure updating open request DB. To filter request based on location, preferred ranges from driver current location. To prevent drivers from taking recently accepted request |
+| Story Points | 1 |
+| Risk-level | low |
 
 ## Accepting
 |   | US 05.01.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To connect with the rider. To commence the ride. To receive payment |
+| Story Points | 3 |
+| Risk-level | medium |
 
 |   | US 05.02.01 |
 | ------------- | ------------- |
@@ -146,9 +146,9 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 06.02.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider, I want to see the current request, even if I am offline. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To view the request information even if rider loses or has low internet connectivity. |
+| Story Points | 1 |
+| Risk-level | low |
 
 ## Location
 |   | US 07.01.01 |
@@ -169,9 +169,9 @@ Here you will find a backlog of our product's requirements in the form of partia
 |   | US 08.01.01 |
 | ------------- | ------------- |
 | Partial User Story  | As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them. |
-| Rationale |  |
-| Story Points |  |
-| Risk-level |  |
+| Rationale | To pay the driver a previously decided upon price |
+| Story Points | 2 |
+| Risk-level | medium |
 
 |   | US 08.02.01 |
 | ------------- | ------------- |
