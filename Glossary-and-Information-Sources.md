@@ -11,7 +11,7 @@ Here you will find a list of special terminology used in our application domain 
 * **Request:** A request is made by a rider who is in need of a ride.
 * **Status:** The status of a ride, it can either be in progress, canceled, or completed.
 * **QR-Bucks:** The form of currency used between riders and drivers. It is like an IOU but in QR code form.
-* **Rating:** The rating of a driver for his/her service, either a thumbs up or a thumbs down.
+* **Rating:** The rating of a driver for his/her service, either a thumbs up (good) or a thumbs down (down).
 * **Profile:** The user profile, displaying information such as name, username, photo, email, phone number and rating of a user.
 * **Geo-location:** The identification or estimation of the real-world geographic location of an object such as mobile phone. [1]
 
