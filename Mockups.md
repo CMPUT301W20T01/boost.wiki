@@ -1,7 +1,5 @@
 # Driver Mockups
 
-<div class="img-with-text">
-
 <img src="https://github.com/CMPUT301W20T01/boost/blob/master/mockups/driver/Active%20Requests%20page.png" height="250" width="130">
 <p>Active Requests page</p>
 
