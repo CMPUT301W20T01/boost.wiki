@@ -12,5 +12,5 @@
 * [Product Backlog](https://github.com/CMPUT301W20T01/boost/wiki/Product-Backlog)
 * User Interface Mockups
 * Storyboard Sequences
-* ![UML Diagram](UML/BoostPart2_UML.png)
+* [Object-Oriented Analysis](https://github.com/CMPUT301W20T01/boost/blob/master/UML/BoostPart2_UML.png)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T01/boost/wiki/Glossary-and-Information-Sources)
