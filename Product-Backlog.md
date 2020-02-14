@@ -31,8 +31,8 @@ Here you will find a backlog of our product's requirements in the form of partia
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want to cancel requests.  |
 | Rationale | To account for people's plans changing. To account for a user accidentally entering the wrong pick up location/destination. |
-| Story Points | low |
-| Risk-level | 1 |
+| Story Points | 1 |
+| Risk-level | low |
 
 |   | US 01.05.01 |
 | ------------- | ------------- |
