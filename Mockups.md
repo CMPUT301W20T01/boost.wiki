@@ -68,7 +68,7 @@
 <img src="https://github.com/CMPUT301W20T01/boost/blob/master/mockups/rider/Request%20Summary%20page.png" height="250" width="130" alt="Request Sumamry page" hspace="20">
 <p>Request Summary page</p>
 
-<img src="https://github.com/CMPUT301W20T01/boost/blob/master/mockups/rider/Ride%20Complete%20page.png" height="250" width="130" alt="Ride Complete page" hspace="20">
+<img src="https://github.com/CMPUT301W20T01/boost/blob/master/mockups/rider/Ride%20Complete%20page%20-%20u.png" height="250" width="130" alt="Ride Complete page" hspace="20">
 <p>Ride Complete page</p>
 
 <img src="https://github.com/CMPUT301W20T01/boost/blob/master/mockups/rider/Ride%20In%20Progress.png" height="250" width="130" alt="Ride In Progress" hspace="20">
