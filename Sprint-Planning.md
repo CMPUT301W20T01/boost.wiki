@@ -9,3 +9,7 @@
 * US 01.10.01
 * US 03.01.01 
 * US 03.02.01
+
+### Alex
+* Signup / Login Activities with firestore
+* General layout of app
