@@ -15,7 +15,7 @@
 * General layout of app
 
 ### Monica
-* layout 
-* Sign up
-* login 
-* database 
+* Layout 
+* Sign up activity
+* Login activity  
+* Adding user Database 
