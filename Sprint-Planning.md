@@ -13,3 +13,9 @@
 ### Alex
 * Signup / Login Activities with firestore
 * General layout of app
+
+### Monica
+* layout 
+* Sign up
+* login 
+* database 
