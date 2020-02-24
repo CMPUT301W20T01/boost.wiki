@@ -1,0 +1,11 @@
+## Week of Feb 19 - Feb 26
+### Michelle
+* US 07.01.01 
+* US 07.02.01
+* Set up Google Maps API
+* Rider Main Page
+
+### Andreea
+* US 01.10.01
+* US 03.01.01 
+* US 03.02.01
