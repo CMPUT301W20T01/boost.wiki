@@ -16,4 +16,4 @@
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T01/boost/wiki/Glossary-and-Information-Sources)
 
 ## Project Part 3 Deliverables
-* [Sprint Planning] (https://github.com/CMPUT301W20T01/boost/wiki/Sprint-Planning)
+* [Sprint Planning](https://github.com/CMPUT301W20T01/boost/wiki/Sprint-Planning)
