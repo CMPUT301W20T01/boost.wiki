@@ -19,3 +19,7 @@
 * Sign up activity
 * Login activity  
 * Adding user Database 
+
+### Nhan
+* US 08.01.01
+* US 08.02.01
