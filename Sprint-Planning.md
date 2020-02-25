@@ -24,6 +24,6 @@
 * US 08.01.01
 * US 08.02.01
 
-### Alex
+### Matthew
 * Signup / Login Activities with firestore
 * set up controllers
