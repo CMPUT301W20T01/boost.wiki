@@ -36,3 +36,6 @@
 * Set up Google Maps API
 
 ## Week of Feb 26 - Feb 4
+### Michelle
+* Ride Class
+* Ride Status Class
