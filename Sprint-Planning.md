@@ -39,3 +39,7 @@
 ### Michelle
 * Ride Class
 * Ride Status Class
+
+### Alex
+* Request a ride (storing ride details into database)
+* Display current ride requests
