@@ -48,4 +48,4 @@
 * implement spinner - signup as a rider or driver
 * Sign up activity
 * Login activity  
-*US 01.05.01 - phone or Email driver
+* US 01.05.01 - phone or Email driver
