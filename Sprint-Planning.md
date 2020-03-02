@@ -45,5 +45,7 @@
 * Display current ride requests
 
 ### Monica 
-* Home page 
-* User profile 
+* implement spinner - signup as a rider or driver
+* Sign up activity
+* Login activity  
+*US 01.05.01 - phone or Email driver
