@@ -39,6 +39,7 @@
 ### Michelle
 * Ride Class
 * Ride Status Class
+* Ride Summary Fragment
 
 ### Alex
 * Request a ride (storing ride details into database)
