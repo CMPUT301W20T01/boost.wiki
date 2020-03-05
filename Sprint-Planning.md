@@ -21,7 +21,6 @@
 * Login activity  
 * Adding user Database 
 
-
 ### Nhan
 * US 08.01.01
 * US 08.02.01
@@ -35,7 +34,7 @@
 * US 07.02.01
 * Set up Google Maps API
 
-## Week of Feb 26 - Feb 4
+## Week of Feb 26 - March 4
 ### Michelle
 * Ride Class
 * Ride Status Class
@@ -50,3 +49,31 @@
 * Sign up activity
 * Login activity  
 * US 01.05.01 - phone or Email driver
+
+## Week of March 4 - March 11
+### Michelle
+* Finish Rider Home page
+* Make draggable markers for selecting location on map
+* Add search bar for locations
+
+### Nhan
+* Driver home page
+* Adding Controllers 
+
+### Alex
+* View active requests page
+* Fix database for Ride
+
+### Andreea
+* Adding more fields to Ride
+* Fix the UML
+* Tests for the models
+* Add rating to Driver class
+
+### Monica
+* Driver or User spinner
+* Finish implementation of RideSummaryFragment
+
+### Matthew
+* User Profile Page
+
