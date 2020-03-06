@@ -73,6 +73,8 @@
 ### Monica
 * Driver or User spinner
 * Finish implementation of RideSummaryFragment
+* add money and + and - buttons on rider main page
+* send rideSummary from fragment to database 
 
 ### Matthew
 * User Profile Page
