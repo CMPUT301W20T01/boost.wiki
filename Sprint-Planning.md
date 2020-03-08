@@ -63,6 +63,7 @@
 ### Alex
 * View active requests page
 * Fix database for Ride
+* Tests for login / signup UI
 
 ### Andreea
 * Adding more fields to Ride
