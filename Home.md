@@ -17,3 +17,4 @@
 
 ## Project Part 3 Deliverables
 * [Sprint Planning](https://github.com/CMPUT301W20T01/boost/wiki/Sprint-Planning)
+* [Product Backlog](https://github.com/CMPUT301W20T01/boost/wiki/Product-Backlog)
