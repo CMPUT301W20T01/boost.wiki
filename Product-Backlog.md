@@ -4,9 +4,19 @@ Here you will find a backlog of our product's requirements in the form of partia
 * **Risk-level:** How hard will this requirement be to implement and how important it is. Can be high, medium, or low.
 * **Rationale:** As a [end user role], I want [the desire] so that [the rationale].
 
+## Project Part 3
+The following user stories were completed in project part 3:
+* US 01.01.01
+* US 01.06.01
+* US 03.01.01
+* US 04.01.01
+* US 07.01.01
+* US 08.01.01
+* US 08.02.01
+
 # User Stories
 ## Requests
-|  | US 01.01.01  |
+|  | US 01.01.01 - DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want to request rides between two locations. |
 | Rationale | To get from one location to another. To let drivers see the request on the system. |
@@ -41,7 +51,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 | Story Points | 3 |
 | Risk-level | high |
 
-|   | US 01.06.01 |
+|   | US 01.06.01 - DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more. |
 | Rationale | To see if the ride is affordable. To tip the driver. |
@@ -85,7 +95,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 | Risk-level | medium | 
 
 ## User Profile
-|   | US 03.01.01 |
+|   | US 03.01.01 - DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a user, I want a profile with a unique username and my contact information. |
 | Rationale | To be able to differentiate between different users. To create a certain amount of anonymity and privacy. |
@@ -107,7 +117,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 | Risk-level | low |
 
 ## Searching
-|   | US 04.01.01 |
+|   | US 04.01.01 - DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a driver, I want to browse and search for open requests by geo-location. |
 | Rationale | To make sure updating open request DB. To filter requests based on location, preferred ranges from driver current location. To prevent drivers from taking recently accepted request |
@@ -152,7 +162,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 | Risk-level | low |
 
 ## Location
-|   | US 07.01.01 |
+|   | US 07.01.01 - DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want to specify a start and end geo-locations on a map for a request. |
 | Rationale | To be able to pick a point on the map where the rider wants to be picked up. To be able to pick a point on the map where the rider wants to be dropped off. |
@@ -167,14 +177,14 @@ Here you will find a backlog of our product's requirements in the form of partia
 | Risk-level | medium |
 
 ## Payment
-|   | US 08.01.01 |
+|   | US 08.01.01 - DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them. |
 | Rationale | To pay the driver a previously decided upon price. |
 | Story Points | 3 |
 | Risk-level | high |
 
-|   | US 08.02.01 |
+|   | US 08.02.01 - DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a driver I want to scan my rider's QR-Bucks to get paid! |
 | Rationale | To get paid the amount previously decided upon. |
