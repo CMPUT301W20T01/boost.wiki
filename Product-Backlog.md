@@ -5,7 +5,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 * **Rationale:** As a [end user role], I want [the desire] so that [the rationale].
 
 ## Project Part 3
-The following user stories were completed in project part 3:
+Completed:
 * US 01.01.01
 * US 01.06.01
 * US 03.01.01
@@ -13,6 +13,28 @@ The following user stories were completed in project part 3:
 * US 07.01.01
 * US 08.01.01
 * US 08.02.01
+
+Partially Completed:
+* US 01.04.01
+* US 01.10.01
+* US 01.11.01
+* US 02.01.01
+* US 03.02.01
+* US 03.03.01
+* US 07.02.01
+
+Not started:
+* US 01.02.01
+* US 01.03.01
+* US 01.05.01
+* US 01.07.01
+* US 01.08.01
+* US 05.01.01
+* US 05.02.01
+* US 05.03.01
+* US 06.01.01
+* US 06.02.01
+
 
 # User Stories
 ## Requests
