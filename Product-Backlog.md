@@ -7,24 +7,23 @@ Here you will find a backlog of our product's requirements in the form of partia
 ## Project Part 3
 Completed:
 * US 01.01.01
+* US 01.02.01
 * US 01.06.01
 * US 03.01.01
-* US 04.01.01
+* US 03.02.01
 * US 07.01.01
 * US 08.01.01
 * US 08.02.01
 
 Partially Completed:
-* US 01.04.01
 * US 01.10.01
 * US 01.11.01
 * US 02.01.01
-* US 03.02.01
 * US 03.03.01
+* US 04.01.01
 * US 07.02.01
 
 Not started:
-* US 01.02.01
 * US 01.03.01
 * US 01.05.01
 * US 01.07.01
@@ -45,7 +44,7 @@ Not started:
 | Story Points | 5 |
 | Risk-level | high |
 
-|   | US 01.02.01  |
+|   | US 01.02.01 - DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want to see the current request I have open. |
 | Rationale | To see what the rider's current request is. To make sure the rider entered the correct information for their request. To cancel the request in case changed of mind. |
@@ -59,7 +58,7 @@ Not started:
 | Story Points | 2 |
 | Risk-level | low |
 
-|   | US 01.04.01 |
+|   | US 01.04.01 - DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want to cancel requests.  |
 | Rationale | To account for people's plans changing. To account for a user accidentally entering the wrong pick up location/destination. |
@@ -124,7 +123,7 @@ Not started:
 | Story Points | 2 |
 | Risk-level | medium |
 
-|   | US 03.02.01 |
+|   | US 03.02.01 - DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a user, I want to edit the contact information in my profile. |
 | Rationale | To be able to add information that was forgotten. To be able to change information that has since changed since the account was made |
@@ -139,7 +138,7 @@ Not started:
 | Risk-level | low |
 
 ## Searching
-|   | US 04.01.01 - DONE |
+|   | US 04.01.01 |
 | ------------- | ------------- |
 | Partial User Story  |  As a driver, I want to browse and search for open requests by geo-location. |
 | Rationale | To make sure updating open request DB. To filter requests based on location, preferred ranges from driver current location. To prevent drivers from taking recently accepted request |
