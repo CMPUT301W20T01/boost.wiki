@@ -80,3 +80,12 @@
 ### Matthew
 * User Profile Page
 
+## Summary for Project Part 3
+### Michelle
+* Google Maps API
+* Rider Main Page
+* Driver Main Page
+* Some parts of Ride Class
+* US 01.01.01 
+* US 01.06.01 
+* US 07.01.01
