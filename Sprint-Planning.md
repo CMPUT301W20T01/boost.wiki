@@ -83,9 +83,11 @@
 ## Summary for Project Part 3
 ### Michelle
 * Google Maps API
-* Rider Main Page
-* Driver Main Page
+* RiderMainPage
+* DriverMainPage
+* RideRequestSummaryFragment
 * Some parts of Ride Class
+* Intent test for Unique Username (SignUpActivityTest)
 * US 01.01.01 
 * US 01.06.01 
 * US 07.01.01
