@@ -115,3 +115,11 @@
 * TestRide, TestUser
 * RideStatus, UserType enums
 * Updated UML
+
+### Monica
+* MainActivity  
+* User class
+* Login activity - login as a Rider or Driver   
+* Adding user Database
+* Enabled user to sign up as a Driver or a Rider using the spinner on MainActivity
+* added CostView and + and - buttons on rider main page for bidding 
