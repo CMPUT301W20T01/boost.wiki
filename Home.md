@@ -3,7 +3,6 @@
 * Matthew Brischuk - AjaxtheOriginal
 * Alex Bali - alexbali
 * Andreea Muresan - andremures
-* Xin Hu - ChinaHuxin
 * Michelle Aubin - michelle-aubin
 * Monica Uwalaka - Monica-Uwalaka
 * Nhan Nguyen - nhtnhan
