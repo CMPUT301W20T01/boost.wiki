@@ -111,3 +111,4 @@
 * ActiveUser, Promise, PromiseImpl
 * TestRide, TestUser
 * RideStatus, UserType enums
+* Updated UML
