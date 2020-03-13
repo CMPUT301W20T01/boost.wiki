@@ -103,3 +103,12 @@
 
 ### Matthew
 * User Profile Page
+
+### Andreea
+* User, Rider, Driver
+* Ride
+* UserStore, RideStore
+* ActiveUser, Promise, PromiseImpl
+* Updated UML
+* TestRide, TestUser
+* RideStatus, UserType enums
