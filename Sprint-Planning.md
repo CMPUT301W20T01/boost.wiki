@@ -109,6 +109,5 @@
 * Ride
 * UserStore, RideStore
 * ActiveUser, Promise, PromiseImpl
-* Updated UML
 * TestRide, TestUser
 * RideStatus, UserType enums
