@@ -8,6 +8,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 Completed:
 * US 01.01.01
 * US 01.02.01
+* US 01.04.01
 * US 01.06.01
 * US 03.01.01
 * US 03.02.01
