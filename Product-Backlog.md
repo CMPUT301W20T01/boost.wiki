@@ -4,7 +4,7 @@ Here you will find a backlog of our product's requirements in the form of partia
 * **Risk-level:** How hard will this requirement be to implement and how important it is. Can be high, medium, or low.
 * **Rationale:** As a [end user role], I want [the desire] so that [the rationale].
 
-## Project Part 3
+## Project Part 3 Summary
 Completed:
 * US 01.01.01
 * US 01.02.01
