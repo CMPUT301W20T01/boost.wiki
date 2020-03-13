@@ -95,6 +95,8 @@
 * US 01.02.01
 * US 01.04.01
 * US 03.01.01
+* Ride Requests
+* Partially Complete: Driver accepting ride functionality
 
 ### Nhan
 * US 08.01.01
