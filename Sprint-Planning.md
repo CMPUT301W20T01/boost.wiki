@@ -123,3 +123,31 @@
 * Adding user Database
 * Enabled user to sign up as a Driver or a Rider using the spinner on MainActivity
 * added CostView and + and - buttons on rider main page for bidding 
+
+## Week of March 16 - March 22
+### Monica:
+* US 01.05.01: Emailing or phoning driver
+
+### Michelle:
+* US 04.01.01
+* US 05.02.01
+* US 07.02.01
+
+### Nhan:
+* US 01.03.01
+* US 01.08.01
+* US 02.01.01
+* US 05.03.01
+
+### Andreea: 
+* US 01.07.01
+* US 01.11.01
+
+### Alex:
+* US 03.03.01
+* US 01.10.01
+
+### Matthew:
+* US 05.01.01
+* Intent Test offline behaviour (US 06.01.01 and US 06.02.01)
+
