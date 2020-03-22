@@ -130,7 +130,6 @@
 
 ### Michelle:
 * US 04.01.01
-* US 05.02.01
 * US 07.02.01
 
 ### Nhan:
@@ -151,3 +150,6 @@
 * US 05.01.01
 * Intent Test offline behaviour (US 06.01.01 and US 06.02.01)
 
+## Week of March 23 - March 29
+### Michelle
+* US 05.02.01
