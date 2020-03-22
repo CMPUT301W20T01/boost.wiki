@@ -139,7 +139,7 @@ Not started:
 | Risk-level | low |
 
 ## Searching
-|   | US 04.01.01 |
+|   | US 04.01.01 - DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a driver, I want to browse and search for open requests by geo-location. |
 | Rationale | To make sure updating open request DB. To filter requests based on location, preferred ranges from driver current location. To prevent drivers from taking recently accepted request |
@@ -191,7 +191,7 @@ Not started:
 | Story Points | 2 |
 | Risk-level | medium |
 
-|   | US 07.02.01 |
+|   | US 07.02.01 - DONE|
 | ------------- | ------------- |
 | Partial User Story  |  As a driver, I want to view start and end geo-locations on a map for a request. |
 | Rationale | To see where a rider wants to be picked up and dropped off so the driver can decide if they want to accept the ride request. |
