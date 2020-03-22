@@ -133,6 +133,24 @@
 * US 07.02.01
 
 ### Nhan:
+* Controllers
+
+### Andreea: 
+* US 01.07.01
+* US 01.11.01
+
+### Alex:
+* US 03.03.01
+
+### Matthew:
+* US 05.01.01
+* Intent Test offline behaviour (US 06.01.01 and US 06.02.01)
+
+## Week of March 23 - March 29
+### Michelle
+* US 05.02.01
+
+### Nhan:
 * US 01.03.01
 * US 01.08.01
 * US 02.01.01
@@ -143,13 +161,4 @@
 * US 01.11.01
 
 ### Alex:
-* US 03.03.01
 * US 01.10.01
-
-### Matthew:
-* US 05.01.01
-* Intent Test offline behaviour (US 06.01.01 and US 06.02.01)
-
-## Week of March 23 - March 29
-### Michelle
-* US 05.02.01
