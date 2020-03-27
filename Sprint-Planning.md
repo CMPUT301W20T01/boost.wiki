@@ -162,3 +162,8 @@
 
 ### Alex:
 * US 01.10.01
+
+### Monica
+* Updated CallActivity and EmailActivity UI
+* Testing CallActivity and EmailActivity 
+* Updated Current ride in progress page  
