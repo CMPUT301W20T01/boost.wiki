@@ -17,21 +17,10 @@ Completed:
 * US 08.02.01
 
 Partially Completed:
-* US 01.10.01
-* US 01.11.01
 * US 02.01.01
-* US 03.03.01
-* US 04.01.01
-* US 07.02.01
+* US 05.02.01
 
 Not started:
-* US 01.03.01
-* US 01.05.01
-* US 01.07.01
-* US 01.08.01
-* US 05.01.01
-* US 05.02.01
-* US 05.03.01
 * US 06.01.01
 * US 06.02.01
 
@@ -52,7 +41,7 @@ Not started:
 | Story Points | 2 |
 | Risk-level | low |
 
-|   | US 01.03.01 |
+|   | US 01.03.01  DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want to be notified if my request is accepted. |
 | Rationale | To be notified that a driver accepts the rider's request and is coming. To see the driver's contact information if need. |
@@ -66,7 +55,7 @@ Not started:
 | Story Points | 1 |
 | Risk-level | low |
 
-|   | US 01.05.01 |
+|   | US 01.05.01 DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want to be able to phone or email the driver who accepted a request. |
 | Rationale | To direct the driver to the rider's exact location. To communicate with the driver. |
@@ -80,28 +69,28 @@ Not started:
 | Story Points | 2 |
 | Risk-level | low |
 
-|   | US 01.07.01 |
+|   | US 01.07.01 DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want to confirm the completion of a request and enable payment.  |
 | Rationale | To confirm that the driver completes my ride request. To confirm that the rider arrives at the destination. To start the payment process. |
 | Story Points | 3 |
 | Risk-level | medium |
 
-|   | US 01.08.01 |
+|   | US 01.08.01 DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want to cancel a ride before the driver picks me up.  |
 | Rationale | To correct your misuse. |
 | Story Points | 5 |
 | Risk-level | medium |
 
-|   | US 01.10.01 |
+|   | US 01.10.01 DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want to see the driver's profile and ratings. |
 | Rationale | To decide if I want the driver who is accepting my ride request. |
 | Story Points | 2 |
 | Risk-level | low |
 
-|   | US 01.11.01 |
+|   | US 01.11.01 DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. |
 | Rationale | To rate the driver. To decide if I should tip him/her. |
@@ -131,7 +120,7 @@ Not started:
 | Story Points | 2 |
 | Risk-level | low |
 
-|   | US 03.03.01 |
+|   | US 03.03.01 DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. |
 | Rationale |To be able to access the driver info when they accept the rider's request. To be able to access the rider info when they request the ride or accept driver's offer. |
@@ -147,7 +136,7 @@ Not started:
 | Risk-level | low |
 
 ## Accepting
-|   | US 05.01.01 |
+|   | US 05.01.01 DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
 | Rationale | To connect with the rider. To commence the ride. To receive payment |
@@ -161,7 +150,7 @@ Not started:
 | Story Points | 2 |
 | Risk-level | medium |
 
-|   | US 05.03.01 |
+|   | US 05.03.01 DONE |
 | ------------- | ------------- |
 | Partial User Story  |  As a driver, I want to be notified if my ride offer was accepted. |
 | Rationale | To confirm the ride before picking up the rider. To be notified if the rider accepts/rejects the ride offer. |
