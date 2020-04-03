@@ -200,3 +200,10 @@
 * Login Activity 
 * US 03.01.01  going to a user's profile using the username 
 * Referencing and citing 
+
+### Nhan
+* Intent testing for RideTracker
+* Implementing and Debugging RideTracker listener
+* Implementing and Debugging DriverAcceptedFragment and RiderAcceptedFragment
+* US 01.03.01, US 05.03.01, 01.08.01, US 02.01.01 (involving notify user when status change) 
+* UML button "Confirm Pickup" and "Cancel Request" on CurrentRideActivity and their implementation in the activity
