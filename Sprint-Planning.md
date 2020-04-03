@@ -196,6 +196,7 @@
 
 ### Alex
 * Intent testing for CallActivity and EmailActivity
+* Unit test for driver and rider classes
 * Login Activity 
-*  US 03.01.01  going to a user's profile using the username 
+* US 03.01.01  going to a user's profile using the username 
 * Referencing and citing 
