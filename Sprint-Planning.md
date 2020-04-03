@@ -187,3 +187,9 @@
 * UML Diagram
 * UI to match the theme
 * Javadocs where missing
+
+### Monica 
+* US 01.05.01
+* Intent test for user profile
+* Updated user profile UI
+* Referencing and citing 
