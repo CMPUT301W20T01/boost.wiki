@@ -193,3 +193,9 @@
 * Intent test for user profile
 * Updated user profile UI
 * Referencing and citing 
+
+### Alex
+* Intent testing for CallActivity and EmailActivity
+* Login Activity 
+*  US 03.01.01  going to a user's profile using the username 
+* Referencing and citing 
