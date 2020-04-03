@@ -167,3 +167,12 @@
 * Updated CallActivity and EmailActivity UI
 * Testing CallActivity and EmailActivity 
 * Updated Current ride in progress page  
+
+## Summary for Project Part 4
+### Michelle
+* US 04.01.01
+* US 07.02.01
+* US 05.02.01
+* Additional unit tests for Ride class
+* Intent test for signing up with a unique username
+* Intent test for requesting a ride
