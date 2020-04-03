@@ -176,3 +176,14 @@
 * Additional unit tests for Ride class
 * Intent test for signing up with a unique username
 * Intent test for requesting a ride
+
+### Andreea
+* US 01.07.01
+* US 01.10.01
+* US 01.11.01
+* US 08.01.01
+* US 08.02.01
+* Ride Complete
+* UML Diagram
+* UI to match the theme
+* Javadocs where missing
